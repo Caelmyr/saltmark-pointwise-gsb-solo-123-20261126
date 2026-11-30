@@ -90,3 +90,35 @@ dialog .top-actions { justify-content: end; }
 .primary:hover { color: #fff8ed; }
 
 .settings select { width: 100%; padding:5px 4px; font-size:12px; min-height:33px; }
+
+.trial-body { padding: 0 15px 14px; display: grid; gap: 10px; }
+.trial-hint, .trial-closed, .receipt-rule, .receipt-status { margin: 0; font-size: 12px; color: var(--muted); }
+.trial-closed { color: var(--accent); font-weight: 700; }
+.trial-sigs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; }
+.sig-row { display: flex; justify-content: space-between; gap: 6px; font-size: 12px;
+  background: #f5ece0; border: 1px solid var(--line); border-radius: 4px; padding: 5px 8px; }
+.sig-row b { font-weight: 700; }
+.sig-row span { font-variant-numeric: tabular-nums; color: var(--green); white-space: nowrap; }
+.sig-out span { color: #a35b4d; }
+.trial-gears { display: grid; gap: 8px; }
+.gear-card { border: 1px solid var(--line); border-radius: 5px; padding: 8px 10px; background: #fbf5ec; }
+.gear-card h4 { margin: 0 0 5px; font-size: 13px; }
+.gear-card p { margin: 3px 0; font-size: 12px; color: var(--muted); }
+.gear-card strong { color: var(--green); font-variant-numeric: tabular-nums; }
+.gear-card.ok { border-left: 3px solid #6f8f7d; }
+.gear-card.bad { border-left: 3px solid #b06a57; opacity: .92; }
+.gear-card .witness.bad { color: #a35b4d; }
+.trial-order { display: grid; gap: 10px; border-top: 1px solid var(--line); padding-top: 10px; }
+.trial-adopt { display: grid; gap: 6px; }
+.trial-adopt label { display: grid; gap: 4px; font-size: 12px; color: var(--muted); }
+.trial-adopt select { width: 100%; min-height: 33px; }
+#gear-recommend { font-size: 12px; color: var(--accent); }
+.gear-detail { font-size: 12px; color: var(--muted); background: #f5ece0; border-radius: 4px; padding: 8px; line-height: 1.6; }
+.gear-detail strong { color: var(--green); font-variant-numeric: tabular-nums; }
+.receipt { display: grid; gap: 8px; border-top: 1px dashed var(--line); padding-top: 10px; }
+.receipt h3 { margin: 0; font-size: 13px; }
+.receipt-pick { display: grid; gap: 4px; font-size: 12px; color: var(--muted); }
+.receipt-pick select { width: 100%; min-height: 33px; }
+.receipt .top-actions { flex-wrap: wrap; }
+.receipt-status.ok { color: #4f7a63; font-weight: 700; }
+.receipt-status.bad { color: #a35b4d; font-weight: 700; }

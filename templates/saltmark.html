@@ -84,6 +84,36 @@
         </div></fieldset>
         <button id="save" class="primary" type="submit">保存并测量</button>
       </form>
+      <section class="panel trial" id="trial-panel">
+        <div class="panel-head"><div><h2>清洗小试试擦单</h2><span>同夹具固定签位 · 本行浅色实点 · 封存带最多可少70个浅点</span></div></div>
+        <div class="trial-body">
+          <p id="trial-hint" class="trial-hint">保存并测量后按当前测量框与阈值开单。</p>
+          <div id="trial-sigs" class="trial-sigs"></div>
+          <div id="trial-gears" class="trial-gears"></div>
+          <p id="trial-closed" class="trial-closed" hidden>两档都不合格，不开单；请调整测量框或阈值后重新保存并测量。</p>
+          <div id="trial-order" class="trial-order" hidden>
+            <div class="trial-adopt">
+              <label>采用档
+                <select id="gear-select"></select>
+              </label>
+              <span id="gear-recommend"></span>
+            </div>
+            <div id="gear-detail" class="gear-detail"></div>
+            <div class="receipt">
+              <h3>接件班实收照核验</h3>
+              <p class="receipt-rule">同机位、同测量框和阈值另拍；只核旧单试擦保证签位的本行浅色实点数，达到原数方可确认。</p>
+              <label class="receipt-pick">实收照
+                <select id="receipt-card"><option value="">选择另一份砖样卡</option></select>
+              </label>
+              <div class="top-actions">
+                <button id="receipt-confirm" class="primary" type="button">确认收件</button>
+                <button id="receipt-return" type="button">回件</button>
+              </div>
+              <p id="receipt-status" class="receipt-status"></p>
+            </div>
+          </div>
+        </div>
+      </section>
       <section class="panel outputs">
         <div class="panel-head"><h2>图像交接</h2></div>
         <div><a id="proof" download>PNG 校样 ↓</a><a id="csv" download>CSV 读数 ↓</a><a id="zip" download>ZIP 砖样卡 ↓</a></div>
